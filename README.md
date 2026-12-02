@@ -1,12 +1,12 @@
-# João Paulo Sousa
+# JoÃ£o Paulo Sousa
 
-**SOC · Blue Team · Cloud Security · Incident Response**
+**SOC Â· Blue Team Â· Cloud Security Â· Incident Response**
 
 ## Certifications
 
-**AWS Certified Cloud Practitioner** · **Microsoft SC-200** · **Microsoft SC-900**
-
-Fortinet FCF · Google Cybersecurity Professional Certificate
+- **AWS Certified Cloud Practitioner (CLF-C02)** — 2026
+- **Microsoft Certified: Security Operations Analyst Associate (SC-200)** — 2026
+- **Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** — 2026
 
 ## About
 
@@ -21,6 +21,6 @@ IT professional and ADS student focused on Cybersecurity and Cloud Security. I d
 | [Cloud Labs](https://github.com/Joaopmsitz/cloud-labs) | AWS, Azure, Microsoft Sentinel, Defender XDR and Cloud Security |
 | [Networking Labs](https://github.com/Joaopmsitz/networking-labs) | CCNA, Cisco Networking Academy and Packet Tracer |
 
-**Certification Roadmap:** CompTIA Security+ · AWS Certified AI Practitioner · AWS Solutions Architect – Associate (SAA) · Cisco CCNA
+**Certification Roadmap:** CompTIA Security+ Â· AWS Certified AI Practitioner Â· AWS Solutions Architect â€“ Associate (SAA) Â· Cisco CCNA
 
-[LinkedIn](https://www.linkedin.com/in/joaopmsitz/) · [Email](mailto:joao.pm.sousa@outlook.com)
+[LinkedIn](https://www.linkedin.com/in/joaopmsitz/) Â· [Email](mailto:joao.pm.sousa@outlook.com)
