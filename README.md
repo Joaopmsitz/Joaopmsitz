@@ -21,6 +21,12 @@ IT professional and ADS student focused on Cybersecurity and Cloud Security. I d
 | [Cloud Labs](https://github.com/Joaopmsitz/cloud-labs) | AWS, Azure, Microsoft Sentinel, Defender XDR and Cloud Security |
 | [Networking Labs](https://github.com/Joaopmsitz/networking-labs) | CCNA, Cisco Networking Academy and Packet Tracer |
 
-**Certification Roadmap:** CompTIA Security+ (SY0-701) | AWS Certified AI Practitioner (AIF-C01) | AWS Solutions Architect - Associate (SAA) | Cisco CCNA
+## Certification Roadmap
+
+- AWS Certified AI Practitioner (AIF-C01)
+- CompTIA Security+ (SY0-701)
+- AWS Certified Solutions Architect - Associate (SAA-C03)
+- Cisco Certified Network Associate (CCNA)
+- AWS Certified CloudOps Engineer - Associate (SOA-C03)
 
 [LinkedIn](https://www.linkedin.com/in/joaopmsitz/) | [Email](mailto:joao.pm.sousa@outlook.com)
