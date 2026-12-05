@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft SC-900 Security, Compliance, and Identity Fundamentals</title>
+  <desc id="desc">Illustrative shield emblem for the SC-900 certification. Verification is provided by the linked Microsoft Learn credential.</desc>
+  <path d="M300 28 518 101 491 385C480 469 403 525 300 573 197 525 120 469 109 385L82 101Z" fill="#092b4c"/>
+  <path d="M300 48 495 113 470 378C461 449 393 500 300 547 207 500 139 449 130 378L105 113Z" fill="#0078d4"/>
+  <path d="M300 48 495 113 482 231H118L105 113Z" fill="#41464d"/>
+  <text x="300" y="132" text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="700">Microsoft</text>
+  <text x="300" y="174" text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="25" letter-spacing="9">CERTIFIED</text>
+  <path d="M42 237Q300 205 558 237L548 355Q300 388 52 355Z" fill="#fff" stroke="#555b63" stroke-width="12" stroke-linejoin="round"/>
+  <text x="300" y="278" text-anchor="middle" fill="#262a30" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700">SECURITY, COMPLIANCE</text>
+  <text x="300" y="312" text-anchor="middle" fill="#262a30" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" letter-spacing="1">AND IDENTITY</text>
+  <text x="300" y="425" text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" letter-spacing="3">FUNDAMENTALS</text>
+  <path d="m300 458 12 26 28 3-21 19 7 28-26-15-26 15 7-28-21-19 28-3Z" fill="#fff"/>
+  <text x="300" y="555" text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" letter-spacing="4">SC-900</text>
+</svg>
