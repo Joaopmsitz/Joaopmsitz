@@ -18,14 +18,14 @@ Click a badge to verify it with the issuer.
     <img src="https://images.credly.com/size/680x680/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="130">
   </a>
   <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JoaopmsItz/9C5335A620146A0D?sharingId=1FC0953C0309F176">
-    <img src="https://img.shields.io/badge/Microsoft_Certified-SC--200-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Certified: Security Operations Analyst Associate (SC-200)">
+    <img src="./assets/sc-200.svg" alt="SC-200 — illustrative certification graphic; verify on Microsoft Learn" width="130">
   </a>
   <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JoaopmsItz/1801B593D07A181?sharingId=1FC0953C0309F176">
-    <img src="https://img.shields.io/badge/Microsoft_Certified-SC--900-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)">
+    <img src="./assets/sc-900.svg" alt="SC-900 — illustrative certification graphic; verify on Microsoft Learn" width="130">
   </a>
 </p>
 
-*Microsoft certification labels link directly to the official, verifiable credentials on Microsoft Learn.*
+*Microsoft graphics are custom visual identifiers, not issuer-issued digital badges. Each links to the corresponding official, verifiable credential on Microsoft Learn.*
 
 Also completed: Google Cybersecurity Professional Certificate.
 
