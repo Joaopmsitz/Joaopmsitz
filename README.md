@@ -35,9 +35,9 @@ Click a badge to verify it with the issuer.
 | [Cloud Labs](https://github.com/Joaopmsitz/cloud-labs) | AWS and Azure exercises focused on cloud infrastructure, security monitoring, threat hunting, and automation. | AWS, Microsoft Azure, Sentinel, Defender XDR, KQL |
 | [Networking Labs](https://github.com/Joaopmsitz/networking-labs) | CCNA learning tracks with hands-on exercises in network fundamentals, switching, routing, and troubleshooting. | Cisco Packet Tracer, Cisco IOS, Wireshark |## In Progress
 
+- **CompTIA Security+ (SY0-701)**
 - **AWS Certified Solutions Architect – Associate (SAA-C03)**
 - **AWS Certified CloudOps Engineer – Associate (SOA-C03)**
-- **CompTIA Security+ (SY0-701)**
 - **Cisco CCNA (200-301)**
 
 ## Contact
