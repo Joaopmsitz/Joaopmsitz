@@ -28,12 +28,37 @@ Click a badge to verify it with the issuer.
 
 ## Hands-on Projects
 
-| Repository | Focus | Tools |
-|---|---|---|
-| [home-cyber-environment](https://github.com/Joaopmsitz/home-cyber-environment) | Virtualized SOC lab | VirtualBox, pfSense, Active Directory, Sysmon, Wazuh |
-| [cybersecurity-labs](https://github.com/Joaopmsitz/cybersecurity-labs) | SOC investigations and DFIR; LetsDefend SOC Analyst path completed | Hack The Box, LetsDefend |
-| [cloud-labs](https://github.com/Joaopmsitz/cloud-labs) | Cloud security labs on Azure and AWS | Microsoft Sentinel, Defender XDR, KQL |
-| [networking-labs](https://github.com/Joaopmsitz/networking-labs) | CCNA study labs | Cisco Packet Tracer, Cisco Networking Academy |
+### [Home Cyber Environment — Home SOC Lab](https://github.com/Joaopmsitz/home-cyber-environment)
+
+An isolated virtual enterprise environment built in VirtualBox to practice security monitoring and foundational SOC workflows. The lab includes pfSense network segmentation (GREEN/LAN and ORANGE/DMZ), an Active Directory domain, a Windows endpoint with Sysmon and PowerShell logging, CrowdSec, and a Wazuh SIEM.
+
+The network, identity, endpoint telemetry, and SIEM foundation has been deployed and validated, including ingestion of Sysmon and PowerShell events into Wazuh. Controlled attack simulations and documented SOC investigation scenarios are part of the next development phases.
+
+**Technologies:** VirtualBox · pfSense · Windows Server · Active Directory · Sysmon · CrowdSec · Wazuh
+
+### [Cybersecurity Labs](https://github.com/Joaopmsitz/cybersecurity-labs)
+
+A practical learning portfolio covering SOC operations, Blue Team, digital forensics, and defensive security through **LetsDefend, Hack The Box, and Hackers do Bem**.
+
+The repository includes **17 documented LetsDefend investigations** across malware, phishing, brute-force, and web attack scenarios; Hack The Box Academy exercises and Sherlock investigations; and **320 hours of Hackers do Bem training**, including its Incident Response and Digital Forensics specialization. Write-ups emphasize alert triage, evidence and log analysis, IOC validation, technical reasoning, and evidence-based conclusions.
+
+**Focus areas:** SOC alert triage · Incident investigation · Threat hunting · MITRE ATT&CK · DFIR · Security hardening
+
+### [Cloud Labs](https://github.com/Joaopmsitz/cloud-labs)
+
+A collection of AWS and Microsoft Azure learning tracks focused on cloud fundamentals, security monitoring, and cloud security.
+
+The Azure portfolio includes a completed and archived six-lab Microsoft Sentinel SOC environment covering deployment, log ingestion and KQL, endpoint telemetry with Azure Monitor Agent and Data Collection Rules, Defender XDR and Advanced Hunting, Sentinel automation with Logic Apps, and Azure Firewall log integration. The repository also documents completion of all six official SC-200 practical labs. The AWS track contains foundational cloud exercises and the AWS SimuLearn Generative AI Architect learning path.
+
+**Technologies:** AWS · Microsoft Azure · Microsoft Sentinel · Defender XDR · Log Analytics · KQL · Azure Monitor · Logic Apps
+
+### [Networking Labs](https://github.com/Joaopmsitz/networking-labs)
+
+A structured networking portfolio supporting CCNA studies through Cisco Networking Academy and Jeremy's IT Lab.
+
+The documented work includes **12 CCNA 1 activities** covering network topologies, physical and logical workspaces, Cisco IOS navigation, console access, initial switch configuration, IP addressing, connectivity validation, TCP/IP and OSI models, and wired/wireless LANs. Additional tracks cover Switching, Routing, and Wireless Essentials (CCNA 2), plus CCNA 200-301 practical notes and exercises.
+
+**Tools:** Cisco Packet Tracer · Cisco IOS · Wireshark
 
 ## In Progress
 
