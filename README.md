@@ -1,6 +1,6 @@
-# JoÃ£o Paulo Sousa
+# João Paulo Sousa
 
-**SOC | Blue Team | Cloud Security | Incident Response**
+**Cybersecurity | Blue Team | SOC Operations | Cloud Security**
 
 ## About
 
@@ -12,10 +12,10 @@ Click a badge to verify it with the issuer.
 
 <p align="center">
   <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JoaopmsItz/9C5335A620146A0D?sharingId=1FC0953C0309F176">
-    <img src="./assets/sc-200.png" alt="SC-200 â€” illustrative certification graphic; verify on Microsoft Learn" width="130">
+    <img src="./assets/sc-200.png" alt="Microsoft Certified: Security Operations Analyst Associate (SC-200)" width="130">
   </a>
   <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JoaopmsItz/1801B593D07A181?sharingId=1FC0953C0309F176">
-    <img src="./assets/sc-900.png" alt="SC-900 â€” illustrative certification graphic; verify on Microsoft Learn" width="130">
+    <img src="./assets/sc-900.png" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)" width="130">
   </a>
   <a href="https://www.credly.com/badges/facb959b-4db2-4c73-9bda-9d5eb0e7f6e0/public_url">
     <img src="https://images.credly.com/size/680x680/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" width="130">
@@ -25,9 +25,6 @@ Click a badge to verify it with the issuer.
   </a>
 </p>
 
-*Microsoft certification images link to the official, verifiable credentials on Microsoft Learn. Each links to the corresponding official, verifiable credential on Microsoft Learn.*
-
-Also completed: Google Cybersecurity Professional Certificate.
 
 ## Hands-on Projects
 
