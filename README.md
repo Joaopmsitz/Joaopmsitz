@@ -62,11 +62,10 @@ The documented work includes **12 CCNA 1 activities** covering network topologie
 
 ## In Progress
 
-- CompTIA Security+ (SY0-701), exam planned for Dec/2026
-- Cisco CyberOps Associate
-- Hackers do Bem: Forensic Analysis and Incident Response
-- Cisco CCNA
-- AWS Solutions Architect Associate (SAA-C03)
+- **AWS Certified Solutions Architect – Associate (SAA-C03)**
+- **AWS Certified CloudOps Engineer – Associate (SOA-C03)**
+- **CompTIA Security+ (SY0-701)**
+- **Cisco CCNA (200-301)**
 
 ## Contact
 
