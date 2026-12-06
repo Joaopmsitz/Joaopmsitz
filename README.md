@@ -11,17 +11,17 @@ IT professional and ADS student focused on security operations. I build and docu
 Click a badge to verify it with the issuer.
 
 <p align="center">
-  <a href="https://www.credly.com/badges/facb959b-4db2-4c73-9bda-9d5eb0e7f6e0/public_url">
-    <img src="https://images.credly.com/size/680x680/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" width="130">
-  </a>
-  <a href="https://www.credly.com/badges/1a64addc-65d9-4235-8166-6a824fc2a1e9/public_url">
-    <img src="https://images.credly.com/size/680x680/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="130">
-  </a>
   <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JoaopmsItz/9C5335A620146A0D?sharingId=1FC0953C0309F176">
     <img src="./assets/sc-200.png" alt="SC-200 â€” illustrative certification graphic; verify on Microsoft Learn" width="130">
   </a>
   <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JoaopmsItz/1801B593D07A181?sharingId=1FC0953C0309F176">
     <img src="./assets/sc-900.png" alt="SC-900 â€” illustrative certification graphic; verify on Microsoft Learn" width="130">
+  </a>
+  <a href="https://www.credly.com/badges/facb959b-4db2-4c73-9bda-9d5eb0e7f6e0/public_url">
+    <img src="https://images.credly.com/size/680x680/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" width="130">
+  </a>
+  <a href="https://www.credly.com/badges/1a64addc-65d9-4235-8166-6a824fc2a1e9/public_url">
+    <img src="https://images.credly.com/size/680x680/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="130">
   </a>
 </p>
 
