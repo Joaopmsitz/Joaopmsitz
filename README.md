@@ -33,7 +33,9 @@ Click a badge to verify it with the issuer.
 | [Home Cyber Environment](https://github.com/Joaopmsitz/home-cyber-environment) | A virtualized SOC lab with network segmentation, Active Directory, endpoint telemetry, and centralized security monitoring. | VirtualBox, pfSense, Windows Server, Sysmon, CrowdSec, Wazuh |
 | [Cybersecurity Labs](https://github.com/Joaopmsitz/cybersecurity-labs) | Practical Blue Team and DFIR portfolio with SOC investigations, threat analysis, and cybersecurity training labs. | LetsDefend, Hack The Box, Wireshark, Nmap, Burp Suite |
 | [Cloud Labs](https://github.com/Joaopmsitz/cloud-labs) | AWS and Azure exercises focused on cloud infrastructure, security monitoring, threat hunting, and automation. | AWS, Microsoft Azure, Sentinel, Defender XDR, KQL |
-| [Networking Labs](https://github.com/Joaopmsitz/networking-labs) | CCNA learning tracks with hands-on exercises in network fundamentals, switching, routing, and troubleshooting. | Cisco Packet Tracer, Cisco IOS, Wireshark |## In Progress
+| [Networking Labs](https://github.com/Joaopmsitz/networking-labs) | CCNA learning tracks with hands-on exercises in network fundamentals, switching, routing, and troubleshooting. | Cisco Packet Tracer, Cisco IOS, Wireshark |
+
+## In Progress
 
 - **CompTIA Security+ (SY0-701)**
 - **AWS Certified Solutions Architect – Associate (SAA-C03)**
