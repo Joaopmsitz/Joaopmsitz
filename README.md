@@ -4,7 +4,7 @@
 
 ## About
 
-IT professional and ADS student focused on security operations. I build and document hands-on labs in security monitoring, incident investigation and cloud security, using Microsoft Sentinel, Defender XDR, Wazuh and KQL. Open to remote and international opportunities.
+IT professional and ADS student focused on SOC operations, Blue Team, and cloud security. I build and document hands-on environments and investigations involving Microsoft Sentinel, Defender XDR, Wazuh, Sysmon, KQL, and AWS/Azure services. My portfolio includes an end-to-end home SOC lab, practical incident investigations, and an applied cybersecurity-awareness project using Python and privacy-conscious data analysis. Open to remote and international opportunities.
 
 ## Certifications
 
@@ -25,15 +25,15 @@ Click a badge to verify it with the issuer.
   </a>
 </p>
 
+## Featured Projects
 
-## Hands-on Projects
-
-| Repository | Overview | Main Tools |
+| Repository | What It Demonstrates | Main Tools |
 |---|---|---|
-| [Home Cyber Environment](https://github.com/Joaopmsitz/home-cyber-environment) | A virtualized SOC lab with network segmentation, Active Directory, endpoint telemetry, and centralized security monitoring. | VirtualBox, pfSense, Windows Server, Sysmon, CrowdSec, Wazuh |
-| [Cybersecurity Labs](https://github.com/Joaopmsitz/cybersecurity-labs) | Practical Blue Team and DFIR portfolio with SOC investigations, threat analysis, and cybersecurity training labs. | LetsDefend, Hack The Box, Wireshark, Nmap, Burp Suite |
-| [Cloud Labs](https://github.com/Joaopmsitz/cloud-labs) | AWS and Azure exercises focused on cloud infrastructure, security monitoring, threat hunting, and automation. | AWS, Microsoft Azure, Sentinel, Defender XDR, KQL |
-| [Networking Labs](https://github.com/Joaopmsitz/networking-labs) | CCNA learning tracks with hands-on exercises in network fundamentals, switching, routing, and troubleshooting. | Cisco Packet Tracer, Cisco IOS, Wireshark |
+| [Home Cyber Environment](https://github.com/Joaopmsitz/home-cyber-environment) | A self-built virtual SOC lab covering network segmentation, Active Directory, endpoint telemetry, custom Wazuh detection, and documented incident investigations. | VirtualBox, pfSense, Active Directory, Sysmon, Wazuh, Atomic Red Team |
+| [Cybersecurity Labs](https://github.com/Joaopmsitz/cybersecurity-labs) | Blue Team and DFIR practice, including SOC alert triage, phishing and malware analysis, threat intelligence, and incident documentation. | LetsDefend, Hack The Box, Wireshark, Nmap, Burp Suite |
+| [Cybersecurity Awareness](https://github.com/Joaopmsitz/cybersecurity-awareness) | An applied cybersecurity-awareness project combining questionnaire automation, Python-based data analysis, privacy-conscious public reporting, visualisations, and automated tests. | Python, pandas, NumPy, Matplotlib, Google Forms, Apps Script, GitHub Actions |
+| [Cloud Labs](https://github.com/Joaopmsitz/cloud-labs) | AWS and Azure hands-on exercises covering cloud infrastructure, Microsoft Sentinel, Defender XDR, KQL, SOAR, and network security. | AWS, Microsoft Azure, Sentinel, Defender XDR, KQL, Logic Apps |
+| [Networking Labs](https://github.com/Joaopmsitz/networking-labs) | CCNA learning tracks with practical exercises in network fundamentals, switching, routing, device configuration, and troubleshooting. | Cisco Packet Tracer, Cisco IOS, Wireshark |
 
 ## In Progress
 
