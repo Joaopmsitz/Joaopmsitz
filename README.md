@@ -11,6 +11,7 @@ IT professional and ADS student focused on SOC operations, Blue Team, and cloud 
 Click a badge to verify it with the issuer.
 
 <p align="center">
+  <img src="./assets/security-plus.svg" alt="CompTIA Security+ Certified" width="130">
   <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JoaopmsItz/9C5335A620146A0D?sharingId=1FC0953C0309F176">
     <img src="./assets/sc-200.png" alt="Microsoft Certified: Security Operations Analyst Associate (SC-200)" width="130">
   </a>
@@ -37,7 +38,6 @@ Click a badge to verify it with the issuer.
 
 ## In Progress
 
-- **CompTIA Security+ (SY0-701)**
 - **AWS Certified Solutions Architect – Associate (SAA-C03)**
 - **AWS Certified CloudOps Engineer – Associate (SOA-C03)**
 - **Cisco CCNA (200-301)**
