@@ -31,10 +31,8 @@ Click a badge to verify it with the issuer.
 | Repository | What It Demonstrates | Main Tools |
 |---|---|---|
 | [Home Cyber Environment](https://github.com/Joaopmsitz/home-cyber-environment) | A self-built virtual SOC lab covering network segmentation, Active Directory, endpoint telemetry, custom Wazuh detection, and documented incident investigations. | VirtualBox, pfSense, Active Directory, Sysmon, Wazuh, Atomic Red Team |
-| [Cybersecurity Labs](https://github.com/Joaopmsitz/cybersecurity-labs) | Blue Team and DFIR practice, including SOC alert triage, phishing and malware analysis, threat intelligence, and incident documentation. | LetsDefend, Hack The Box, Wireshark, Nmap, Burp Suite |
+| [Labs](https://github.com/Joaopmsitz/labs) | Consolidated hands-on practice: [cybersecurity](https://github.com/Joaopmsitz/labs/tree/main/cybersecurity) (Blue Team/DFIR, SOC triage, phishing and malware analysis), [cloud](https://github.com/Joaopmsitz/labs/tree/main/cloud) (AWS/Azure, Microsoft Sentinel, Defender XDR, KQL, SOAR) and [networking](https://github.com/Joaopmsitz/labs/tree/main/networking) (CCNA tracks, switching, routing, troubleshooting). | LetsDefend, Hack The Box, Wireshark, Microsoft Sentinel, KQL, Cisco Packet Tracer |
 | [Cybersecurity Awareness](https://github.com/Joaopmsitz/cybersecurity-awareness) | An applied cybersecurity-awareness project combining questionnaire automation, Python-based data analysis, privacy-conscious public reporting, visualisations, and automated tests. | Python, pandas, NumPy, Matplotlib, Google Forms, Apps Script, GitHub Actions |
-| [Cloud Labs](https://github.com/Joaopmsitz/cloud-labs) | AWS and Azure hands-on exercises covering cloud infrastructure, Microsoft Sentinel, Defender XDR, KQL, SOAR, and network security. | AWS, Microsoft Azure, Sentinel, Defender XDR, KQL, Logic Apps |
-| [Networking Labs](https://github.com/Joaopmsitz/networking-labs) | CCNA learning tracks with practical exercises in network fundamentals, switching, routing, device configuration, and troubleshooting. | Cisco Packet Tracer, Cisco IOS, Wireshark |
 
 ## In Progress
 
