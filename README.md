@@ -11,7 +11,9 @@ IT professional and ADS student focused on SOC operations, Blue Team, and cloud 
 Click a badge to verify it with the issuer.
 
 <p align="center">
-  <img src="./assets/security-plus.svg" alt="CompTIA Security+ Certified" width="130">
+  <a href="https://www.credly.com/badges/820228cb-14b6-42d9-b254-b5fa10559986/public_url">
+    <img src="./assets/security-plus.svg" alt="CompTIA Security+ Certified" width="130">
+  </a>
   <a href="https://learn.microsoft.com/api/credentials/share/pt-br/JoaopmsItz/9C5335A620146A0D?sharingId=1FC0953C0309F176">
     <img src="./assets/sc-200.png" alt="Microsoft Certified: Security Operations Analyst Associate (SC-200)" width="130">
   </a>
